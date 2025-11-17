@@ -1,0 +1,5 @@
+Name: Test Item
+Price: 10.0aed
+Category: Test Category
+Quantity: 1
+Total 10.0

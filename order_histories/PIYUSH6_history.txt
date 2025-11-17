@@ -1,0 +1,20 @@
+Order Date: Sun Dec 01 18:03:47 IST 2024
+Customer Status: VIP
+Delivery Address: brtb
+Payment Method: bgrbr
+Order Items:
+- Ice Cream : AED3.0
+- Ice Cream : AED3.0
+Total: AED6.0
+Special Request: brtbr
+------------------
+Order Date: Sun Dec 01 18:03:47 IST 2024
+Customer Status: VIP
+Delivery Address: brtb
+Payment Method: bgrbr
+Order Items:
+- Ice Cream : AED3.0
+- Ice Cream : AED3.0
+Total: AED6.0
+Special Request: brtbr
+------------------

@@ -1,0 +1,5 @@
+Name: Coffee
+Price: 2.0aed
+Category: Beverages
+Quantity: 5
+Total 10.0

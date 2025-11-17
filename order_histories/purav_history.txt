@@ -1,0 +1,31 @@
+Order Date: Fri Nov 29 18:57:08 IST 2024
+Customer Status: VIP
+Items:
+- Coke : AED1.0
+- Coke : AED1.0
+- Coke : AED1.0
+- Coke : AED1.0
+Total: AED4.0
+Special Request: hvvvj
+------------------
+Order Date: Fri Nov 29 19:00:25 IST 2024
+Customer Status: VIP
+Items:
+- Burger : AED5.0
+- Burger : AED5.0
+- Burger : AED5.0
+- Burger : AED5.0
+- Burger : AED5.0
+- Burger : AED5.0
+- Burger : AED5.0
+- Burger : AED5.0
+- Burger : AED5.0
+- Burger : AED5.0
+- Ice Cream : AED3.0
+- Ice Cream : AED3.0
+- Ice Cream : AED3.0
+- Ice Cream : AED3.0
+- Ice Cream : AED3.0
+Total: AED65.0
+Special Request: vbfv
+------------------

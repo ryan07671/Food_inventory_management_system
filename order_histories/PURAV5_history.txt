@@ -1,0 +1,9 @@
+Order Date: Fri Nov 29 20:01:10 IST 2024
+Customer Status: VIP
+Delivery Address: gbgrbr
+Payment Method: fbgfb
+Order Items:
+- Burger : AED5.0
+Total: AED5.0
+Special Request: bbbrb
+------------------

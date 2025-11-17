@@ -1,0 +1,19 @@
+Order Date: Fri Nov 29 19:20:36 IST 2024
+Customer Status: VIP
+Delivery Address: gjcghc
+Payment Method: cfccg
+Order Items:
+- Burger : AED5.0
+- Burger : AED5.0
+- Burger : AED5.0
+- Burger : AED5.0
+- Burger : AED5.0
+- Burger : AED5.0
+- Burger : AED5.0
+- Burger : AED5.0
+- Burger : AED5.0
+- Burger : AED5.0
+- Burger : AED5.0
+Total: AED55.0
+Special Request: cghgcg
+------------------

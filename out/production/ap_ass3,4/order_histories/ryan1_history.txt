@@ -1,0 +1,13 @@
+Order Date: Wed Nov 27 23:54:42 IST 2024
+Items:
+- Coke : AED1.0
+Total: AED1.0
+Special Request: kjbbj
+------------------
+Order Date: Fri Nov 29 19:05:23 IST 2024
+Customer Status: VIP
+Items:
+- Burger : AED5.0
+Total: AED5.0
+Special Request: vjhvh
+------------------

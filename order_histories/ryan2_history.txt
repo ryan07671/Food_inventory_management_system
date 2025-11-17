@@ -1,0 +1,9 @@
+Order Date: Thu Nov 28 00:01:59 IST 2024
+Items:
+- Coffee : AED2.0
+- Coffee : AED2.0
+- Coffee : AED2.0
+- Coffee : AED2.0
+Total: AED8.0
+Special Request: vdf
+------------------

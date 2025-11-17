@@ -1,0 +1,7 @@
+Order Date: Wed Nov 27 23:52:04 IST 2024
+Status: Pending
+Items:
+- Coffee : AED2.0
+Total: AED2.0
+Special Request: strong coffee
+------------------
